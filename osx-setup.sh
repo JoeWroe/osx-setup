@@ -112,6 +112,8 @@ function run_apps_setup {
 		select opt in \
 			"1Password" \
 			"1Password CLI" \
+			"Brave Browser" \
+			"Claude" \
 			"Clocker" \
 			"Google Chrome" \
 			"Insomnia" \
@@ -125,6 +127,8 @@ function run_apps_setup {
 			case $opt in
 				"1Password")	   brew install --cask 1password ;;
 				"1Password CLI") brew install --cask 1password-cli ;;
+				"Brave Browser") brew install --cask brave-browser ;;
+				"Claude")        brew install --cask claude ;;
 				"Clocker")       brew install --cask clocker ;;
 				"Google Chrome") brew install --cask google-chrome ;;
 				"Insomnia")      brew install --cask insomnia ;;
